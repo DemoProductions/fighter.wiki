@@ -1,6 +1,6 @@
 ## Features
-* Character Animations(idle, kick, run)
-* New Animations(light kick, jump, fall, knock back, dead)
+* Character Animations (idle, kick, run)
+* New Animations (light kick, jump, fall, knock back, dead)
 * Stage
 * Possible New Animations (light hit into combo, special attack, block/dash)
 
